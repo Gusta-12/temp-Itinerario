@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reciclagem e Gestão de Resíduos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2e7d32;
+      margin-bottom: 1rem;
+    }
+    .card {
+      background: white;
+      padding: 1.2rem;
+      margin: 1rem 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    #topBtn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #2e7d32;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #topBtn:hover {
+      background: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Reciclagem e Gestão de Resíduos</h1>
+    <p>Informações simples e práticas para ajudar a comunidade a cuidar melhor do lixo e do meio ambiente</p>
+    <nav>
+      <a href="#separacao">Como separar o lixo</a>
+      <a href="#impacto">Por que reciclar?</a>
+      <a href="#compostagem">Compostagem</a>
+      <a href="#ecoponto">Ecoponto local</a>
+      <a href="#dicas">Dicas rápidas</a>
+    </nav>
+  </header>
+
+  <section id="separacao">
+    <h2>Como separar o lixo</h2>
+    <div class="card">
+      <p>Separar corretamente o lixo em casa é simples e faz toda a diferença. Veja as principais categorias:</p>
+      <ul>
+        <li><b>Orgânico:</b> restos de comida, cascas de frutas, folhas.</li>
+        <li><b>Reciclável:</b> papel limpo, plásticos, metais e vidros.</li>
+        <li><b>Rejeito:</b> aquilo que não pode ser reaproveitado (ex.: papel higiênico, fraldas, cerâmica quebrada).</li>
+      </ul>
+      <p><b>Dica:</b> lave as embalagens antes de descartar para evitar contaminação e mau cheiro.</p>
+    </div>
+  </section>
+
+  <section id="impacto">
+    <h2>Por que reciclar?</h2>
+    <div class="card">
+      <p>A reciclagem traz benefícios importantes para todos:</p>
+      <ul>
+        <li><b>Para o meio ambiente:</b> reduz a poluição e o uso de aterros.</li>
+        <li><b>Para a comunidade:</b> gera renda para famílias de catadores.</li>
+        <li><b>Para o futuro:</b> diminui o desperdício e economiza recursos naturais.</li>
+      </ul>
+      <p>No mundo, apenas <b>9% do plástico é reciclado</b>. Separar corretamente em casa é o primeiro passo para mudar essa realidade.</p>
+    </div>
+  </section>
+
+  <section id="compostagem">
+    <h2>Compostagem: transformando lixo em adubo</h2>
+    <div class="card">
+      <p>Grande parte do lixo das casas é orgânico. Em vez de jogar fora, você pode transformá-lo em adubo para hortas e jardins.</p>
+      <p><b>Como fazer:</b> junte restos de frutas, verduras, borra de café e folhas secas em um balde ou composteira. Em poucas semanas, terá um adubo natural e rico para o solo.</p>
+    </div>
+  </section>
+
+  <section id="ecoponto">
+    <h2>Ecoponto da comunidade</h2>
+    <div class="card">
+      <p>A comunidade conta com um <b>ecoponto</b> que recebe materiais recicláveis limpos e separados.</p>
+      <p>Ao levar seus recicláveis até lá, você ajuda:</p>
+      <ul>
+        <li>A reduzir a poluição ambiental;</li>
+        <li>A gerar renda para famílias carentes;</li>
+        <li>A fortalecer a economia local.</li>
+      </ul>
+      <p><b>Participe:</b> cada garrafa plástica ou lata separada faz diferença!</p>
+    </div>
+  </section>
+
+  <section id="dicas">
+    <h2>Dicas rápidas</h2>
+    <div class="card">
+      <ul>
+        <li>Use sacolas diferentes para separar recicláveis e orgânicos.</li>
+        <li>Evite o uso de descartáveis (canudos, copos plásticos, talheres).</li>
+        <li>Reaproveite embalagens de vidro e potes plásticos.</li>
+        <li>Informe vizinhos e amigos sobre o ecoponto.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Projeto comunitário - Reciclagem e Gestão de Resíduos | 2025</p>
+  </footer>
+
+  <button onclick="topFunction()" id="topBtn">▲ Topo</button>
+
+  <script>
+    // Botão voltar ao topo
+    const btn = document.getElementById("topBtn");
+    window.onscroll = function() {
+      btn.style.display = (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) ? "block" : "none";
+    };
+    function topFunction() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+
+</body>
+</html>
